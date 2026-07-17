@@ -1,0 +1,6 @@
+{
+  "name": "Creative Business Manager",
+  "description": "A modern, clean, responsive web application for a freelance graphic designer to manage clients, projects, and auto-generate invoices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
